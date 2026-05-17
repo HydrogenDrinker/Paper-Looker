@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+data/pdfs/
+data/logs/
+data/reports/
+research_db/
+*.egg-info/
+dist/
+build/
+OVERALL.md
